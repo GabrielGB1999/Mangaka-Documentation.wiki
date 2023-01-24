@@ -1,0 +1,1 @@
+Mangaka is a Blender addon that allows users to quickly and easily convert their 3D rendered images into a manga-like illustration. With just a few clicks, users can apply a unique manga-style aesthetic to their renders and create eye-catching and distinctive images. Whether you're an artist, animator, or designer, Mangaka makes it easy to add a touch of manga to your work.
